@@ -20,7 +20,7 @@ The application supports:
 
 > Architecture diagram showing the full AWS infrastructure
 
-![Architecture](https://raw.githubusercontent.com/webapp-cloud-native/.github/main/architecture.png)
+![Architecture](https://github.com/webapp-cloud-native/webapp/blob/main/architecture.png)
 
 The application follows a multi-tier architecture deployed within a VPC:
 
